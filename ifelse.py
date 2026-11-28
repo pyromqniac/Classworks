@@ -51,8 +51,8 @@ print(-2 ** 2)         # -4 — сначала степень, затем зна
 a = 10
 b = 20
 
-print(a == b)     # False — равно
-print(a != b)     # True  — не равно
+print(a == b)     # False — не равно
+print(a != b)     # True  — равно
 print(a > b)      # False — больше
 print(a < b)      # True  — меньше
 print(a >= b)     # False — больше или равно
