@@ -72,6 +72,10 @@ print(age < 14 and has_pass)    # False — одно условие ложно
 print(age < 14 or has_pass)     # True — хотя бы одно условие истинно
 print(not (age >= 18))         # False — not меняет True на False
 
+# приоритет and склоняется на false
+# приоритет or склоняется на true
+# приоритет not меняет значение на противоположное
+
 # Порядок выполнения логических операторов — not, затем and, затем or.
 print(True or False and False)     # True
 print((True or False) and False)   # False
