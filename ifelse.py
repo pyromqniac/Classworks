@@ -110,4 +110,4 @@ elif age < 18:
     else:
         print("Bye")         # При age = 15 и name = "Alex" → Bye
 else:
-    print("Error")           # При age = 18 → Error
+    print("Error")           # При age = 18 → Error 
