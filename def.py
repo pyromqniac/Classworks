@@ -13,8 +13,12 @@
 # print(power(3))  # Output: 10
 # print(power(2, 3, 4))  # Output: 12
 
-def test2(num1, num2, str2):
-    result1 = num1 * num2
-    print(f'blablabla {result1}, {str2}')
+# def test2(num1, num2, str2):
+#     result1 = num1 * num2
+#     print(f'blablabla {result1}, {str2}')
 
-test2(3, 4, 'hello')  # Output: blablabla 12, hello
+# test2(3, 4, 'hello')  # Output: blablabla 12, hello
+
+def make_order(item, quantity, price):
+    total_cost = quantity * price
+    return f"Order: {quantity} x {item} at ${price} each. Total cost: ${total_cost}"
